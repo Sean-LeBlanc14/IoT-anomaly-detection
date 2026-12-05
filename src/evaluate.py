@@ -18,9 +18,21 @@ THRESHOLD_PCT = 99.0
 DETECTORS = ["iforest", "ae", "pca", "ocsvm", "kmeans"]
 
 
-def build_detector(device: int, detector: str, seed: int = 0):
+def build_detector(device: int, detector: str, seed: int = 0,
+                   poison_attack: str | None = None, poison_frac: float = 0.0):
     benign, attacks = load_device(device)
     train, val, test = split_benign(benign)
+
+    if poison_frac > 0:
+        rng = np.random.default_rng(seed)
+        n = int(poison_frac * len(train))
+        src = attacks[poison_attack]
+        picked = rng.choice(len(src), size=n, replace=False)
+        train = train.copy()
+        train.iloc[rng.choice(len(train), size=n, replace=False)] = src.iloc[picked].to_numpy()
+        # Drop the injected rows from evaluation so recall isn't measured on rows
+        # the model trained on.
+        attacks = {**attacks, poison_attack: src.drop(src.index[picked])}
 
     scaler = StandardScaler().fit(train.to_numpy())
     tx = lambda x: scaler.transform(np.asarray(x)).astype(np.float32)
