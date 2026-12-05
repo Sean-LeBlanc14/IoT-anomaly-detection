@@ -1,0 +1,110 @@
+{
+  "device": 7,
+  "detector": "pca",
+  "windows": [
+    1,
+    5,
+    10,
+    25,
+    50,
+    100
+  ],
+  "results": {
+    "1": {
+      "alert_fpr": 0.008225954901058444,
+      "false_alerts_per_10k": 29.91256327657616,
+      "gafgyt.combo": {
+        "detection": 0.9998125074570898,
+        "delay_rows": 2
+      },
+      "gafgyt.junk": {
+        "detection": 0.9997526938703409,
+        "delay_rows": 2
+      },
+      "gafgyt.scan": {
+        "detection": 0.9997472741714203,
+        "delay_rows": 2
+      }
+    },
+    "5": {
+      "alert_fpr": 0.006329113924050633,
+      "false_alerts_per_10k": 10.354348826507135,
+      "gafgyt.combo": {
+        "detection": 0.9998295406119492,
+        "delay_rows": 15
+      },
+      "gafgyt.junk": {
+        "detection": 0.9997879933571252,
+        "delay_rows": 11
+      },
+      "gafgyt.scan": {
+        "detection": 0.999783346573265,
+        "delay_rows": 11
+      }
+    },
+    "10": {
+      "alert_fpr": 0.004143884892086331,
+      "false_alerts_per_10k": 5.177174413253567,
+      "gafgyt.combo": {
+        "detection": 0.9998636208660076,
+        "delay_rows": 18
+      },
+      "gafgyt.junk": {
+        "detection": 0.9998586372632174,
+        "delay_rows": 14
+      },
+      "gafgyt.scan": {
+        "detection": 0.9998555383004081,
+        "delay_rows": 14
+      }
+    },
+    "25": {
+      "alert_fpr": 0.0027649769585253456,
+      "false_alerts_per_10k": 2.300966405890474,
+      "gafgyt.combo": {
+        "detection": 1.0,
+        "delay_rows": 25
+      },
+      "gafgyt.junk": {
+        "detection": 1.0,
+        "delay_rows": 25
+      },
+      "gafgyt.scan": {
+        "detection": 1.0,
+        "delay_rows": 25
+      }
+    },
+    "50": {
+      "alert_fpr": 0.0007499278915488896,
+      "false_alerts_per_10k": 0.5752416014726185,
+      "gafgyt.combo": {
+        "detection": 1.0,
+        "delay_rows": 50
+      },
+      "gafgyt.junk": {
+        "detection": 1.0,
+        "delay_rows": 50
+      },
+      "gafgyt.scan": {
+        "detection": 1.0,
+        "delay_rows": 50
+      }
+    },
+    "100": {
+      "alert_fpr": 0.00011570726063060458,
+      "false_alerts_per_10k": 0.5752416014726185,
+      "gafgyt.combo": {
+        "detection": 1.0,
+        "delay_rows": 100
+      },
+      "gafgyt.junk": {
+        "detection": 1.0,
+        "delay_rows": 100
+      },
+      "gafgyt.scan": {
+        "detection": 1.0,
+        "delay_rows": 100
+      }
+    }
+  }
+}

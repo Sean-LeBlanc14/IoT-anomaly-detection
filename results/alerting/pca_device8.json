@@ -1,0 +1,230 @@
+{
+  "device": 8,
+  "detector": "pca",
+  "windows": [
+    1,
+    5,
+    10,
+    25,
+    50,
+    100
+  ],
+  "results": {
+    "1": {
+      "alert_fpr": 0.00920857750016099,
+      "false_alerts_per_10k": 56.66816923175993,
+      "gafgyt.combo": {
+        "detection": 0.999926312105079,
+        "delay_rows": 2
+      },
+      "gafgyt.junk": {
+        "detection": 0.9994751390881417,
+        "delay_rows": 2
+      },
+      "gafgyt.scan": {
+        "detection": 0.9993171608265948,
+        "delay_rows": 2
+      },
+      "mirai.ack": {
+        "detection": 0.9999641191245067,
+        "delay_rows": 2
+      },
+      "mirai.scan": {
+        "detection": 0.9956455475723928,
+        "delay_rows": 19
+      },
+      "mirai.syn": {
+        "detection": 0.9999363639979318,
+        "delay_rows": 9
+      },
+      "mirai.udp": {
+        "detection": 0.9999407423014374,
+        "delay_rows": 10
+      },
+      "mirai.udpplain": {
+        "detection": 0.9999105362711518,
+        "delay_rows": 2
+      }
+    },
+    "5": {
+      "alert_fpr": 0.0038003220611916265,
+      "false_alerts_per_10k": 7.727477622512718,
+      "gafgyt.combo": {
+        "detection": 0.9999447300060798,
+        "delay_rows": 8
+      },
+      "gafgyt.junk": {
+        "detection": 0.9995100612423448,
+        "delay_rows": 19
+      },
+      "gafgyt.scan": {
+        "detection": 0.9993530067215413,
+        "delay_rows": 23
+      },
+      "mirai.ack": {
+        "detection": 0.9999730883777674,
+        "delay_rows": 8
+      },
+      "mirai.scan": {
+        "detection": 0.995710490789531,
+        "delay_rows": 21
+      },
+      "mirai.syn": {
+        "detection": 0.9999522714798228,
+        "delay_rows": 11
+      },
+      "mirai.udp": {
+        "detection": 0.9999539094650206,
+        "delay_rows": 12
+      },
+      "mirai.udpplain": {
+        "detection": 0.9999233128834356,
+        "delay_rows": 5
+      }
+    },
+    "10": {
+      "alert_fpr": 0.0021262886597938143,
+      "false_alerts_per_10k": 1.2879129370854532,
+      "gafgyt.combo": {
+        "detection": 1.0,
+        "delay_rows": 10
+      },
+      "gafgyt.junk": {
+        "detection": 0.9995799789989499,
+        "delay_rows": 22
+      },
+      "gafgyt.scan": {
+        "detection": 0.999424791486914,
+        "delay_rows": 26
+      },
+      "mirai.ack": {
+        "detection": 1.0,
+        "delay_rows": 10
+      },
+      "mirai.scan": {
+        "detection": 0.9957100237364169,
+        "delay_rows": 24
+      },
+      "mirai.syn": {
+        "detection": 0.9999681797209361,
+        "delay_rows": 14
+      },
+      "mirai.udp": {
+        "detection": 0.9999670771054191,
+        "delay_rows": 15
+      },
+      "mirai.udpplain": {
+        "detection": 0.999910525979421,
+        "delay_rows": 10
+      }
+    },
+    "25": {
+      "alert_fpr": 0.0010964205095130603,
+      "false_alerts_per_10k": 0.6439564685427266,
+      "gafgyt.combo": {
+        "detection": 1.0,
+        "delay_rows": 25
+      },
+      "gafgyt.junk": {
+        "detection": 0.9998599194536859,
+        "delay_rows": 29
+      },
+      "gafgyt.scan": {
+        "detection": 0.9997122405668861,
+        "delay_rows": 33
+      },
+      "mirai.ack": {
+        "detection": 1.0,
+        "delay_rows": 25
+      },
+      "mirai.scan": {
+        "detection": 0.995926458415022,
+        "delay_rows": 31
+      },
+      "mirai.syn": {
+        "detection": 1.0,
+        "delay_rows": 25
+      },
+      "mirai.udp": {
+        "detection": 1.0,
+        "delay_rows": 25
+      },
+      "mirai.udpplain": {
+        "detection": 1.0,
+        "delay_rows": 25
+      }
+    },
+    "50": {
+      "alert_fpr": 0.0,
+      "false_alerts_per_10k": 0.0,
+      "gafgyt.combo": {
+        "detection": 1.0,
+        "delay_rows": 50
+      },
+      "gafgyt.junk": {
+        "detection": 1.0,
+        "delay_rows": 50
+      },
+      "gafgyt.scan": {
+        "detection": 1.0,
+        "delay_rows": 50
+      },
+      "mirai.ack": {
+        "detection": 1.0,
+        "delay_rows": 50
+      },
+      "mirai.scan": {
+        "detection": 0.9960114208495892,
+        "delay_rows": 50
+      },
+      "mirai.syn": {
+        "detection": 1.0,
+        "delay_rows": 50
+      },
+      "mirai.udp": {
+        "detection": 1.0,
+        "delay_rows": 50
+      },
+      "mirai.udpplain": {
+        "detection": 1.0,
+        "delay_rows": 50
+      }
+    },
+    "100": {
+      "alert_fpr": 0.0,
+      "false_alerts_per_10k": 0.0,
+      "gafgyt.combo": {
+        "detection": 1.0,
+        "delay_rows": 100
+      },
+      "gafgyt.junk": {
+        "detection": 1.0,
+        "delay_rows": 100
+      },
+      "gafgyt.scan": {
+        "detection": 1.0,
+        "delay_rows": 100
+      },
+      "mirai.ack": {
+        "detection": 1.0,
+        "delay_rows": 100
+      },
+      "mirai.scan": {
+        "detection": 0.9960070694508084,
+        "delay_rows": 100
+      },
+      "mirai.syn": {
+        "detection": 1.0,
+        "delay_rows": 100
+      },
+      "mirai.udp": {
+        "detection": 1.0,
+        "delay_rows": 100
+      },
+      "mirai.udpplain": {
+        "detection": 1.0,
+        "delay_rows": 100
+      }
+    }
+  }
+}

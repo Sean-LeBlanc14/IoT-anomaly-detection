@@ -1,0 +1,17 @@
+{
+  "device": 8,
+  "detector": "pca",
+  "threshold_pct": 99.0,
+  "seed": 0,
+  "results": {
+    "fpr": 0.00920857750016099,
+    "gafgyt.combo": 0.999926312105079,
+    "gafgyt.junk": 0.9994751390881417,
+    "gafgyt.scan": 0.9993171608265948,
+    "mirai.ack": 0.9999641191245067,
+    "mirai.scan": 0.9956455475723928,
+    "mirai.syn": 0.9999363639979318,
+    "mirai.udp": 0.9999407423014374,
+    "mirai.udpplain": 0.9999105362711518
+  }
+}

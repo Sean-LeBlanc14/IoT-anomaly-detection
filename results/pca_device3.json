@@ -1,0 +1,12 @@
+{
+  "device": 3,
+  "detector": "pca",
+  "threshold_pct": 99.0,
+  "seed": 0,
+  "results": {
+    "fpr": 0.003682676077949977,
+    "gafgyt.combo": 0.9998679594069491,
+    "gafgyt.junk": 0.9997650770211767,
+    "gafgyt.scan": 0.9993954480796586
+  }
+}

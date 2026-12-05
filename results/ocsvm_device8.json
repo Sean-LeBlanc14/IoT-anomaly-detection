@@ -1,0 +1,17 @@
+{
+  "device": 8,
+  "detector": "ocsvm",
+  "threshold_pct": 99.0,
+  "seed": 0,
+  "results": {
+    "fpr": 0.00508725610148754,
+    "gafgyt.combo": 0.999926312105079,
+    "gafgyt.junk": 0.9995801112705133,
+    "gafgyt.scan": 0.9993171608265948,
+    "mirai.ack": 1.0,
+    "mirai.scan": 0.993359460047899,
+    "mirai.syn": 0.9999602274987074,
+    "mirai.udp": 0.9999407423014374,
+    "mirai.udpplain": 0.9999872194673074
+  }
+}

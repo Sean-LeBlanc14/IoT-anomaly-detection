@@ -1,0 +1,235 @@
+{
+  "device": 3,
+  "detector": "kmeans",
+  "rates": [
+    1.0,
+    0.5,
+    0.2,
+    0.1,
+    0.05,
+    0.02,
+    0.01,
+    0.005,
+    0.002,
+    0.001,
+    0.0005,
+    0.0002,
+    0.0001,
+    5e-05,
+    2e-05,
+    1e-05,
+    0.0
+  ],
+  "detection": {
+    "gafgyt.combo": {
+      "1.0": {
+        "attack_rows": 1.0,
+        "benign_rows": 0.9996
+      },
+      "0.5": {
+        "attack_rows": 1.0,
+        "benign_rows": 0.9996
+      },
+      "0.2": {
+        "attack_rows": 1.0,
+        "benign_rows": 0.9996
+      },
+      "0.1": {
+        "attack_rows": 1.0,
+        "benign_rows": 0.9996
+      },
+      "0.05": {
+        "attack_rows": 1.0,
+        "benign_rows": 0.9996
+      },
+      "0.02": {
+        "attack_rows": 1.0,
+        "benign_rows": 0.9534
+      },
+      "0.01": {
+        "attack_rows": 0.9992,
+        "benign_rows": 0.722
+      },
+      "0.005": {
+        "attack_rows": 0.8906,
+        "benign_rows": 0.1666
+      },
+      "0.002": {
+        "attack_rows": 0.4492,
+        "benign_rows": 0.0056
+      },
+      "0.001": {
+        "attack_rows": 0.0018,
+        "benign_rows": 0.005
+      },
+      "0.0005": {
+        "attack_rows": 0.0016,
+        "benign_rows": 0.0046
+      },
+      "0.0002": {
+        "attack_rows": 0.0016,
+        "benign_rows": 0.0044
+      },
+      "0.0001": {
+        "attack_rows": 0.0016,
+        "benign_rows": 0.0042
+      },
+      "5e-05": {
+        "attack_rows": 0.0016,
+        "benign_rows": 0.0042
+      },
+      "2e-05": {
+        "attack_rows": 0.0016,
+        "benign_rows": 0.0042
+      },
+      "1e-05": {
+        "attack_rows": 0.0016,
+        "benign_rows": 0.0042
+      },
+      "0.0": {
+        "attack_rows": 0.0016,
+        "benign_rows": 0.0042
+      }
+    },
+    "gafgyt.junk": {
+      "1.0": {
+        "attack_rows": 0.9996,
+        "benign_rows": 0.9994
+      },
+      "0.5": {
+        "attack_rows": 0.9996,
+        "benign_rows": 0.9994
+      },
+      "0.2": {
+        "attack_rows": 0.9996,
+        "benign_rows": 0.9994
+      },
+      "0.1": {
+        "attack_rows": 0.9996,
+        "benign_rows": 0.9994
+      },
+      "0.05": {
+        "attack_rows": 0.9996,
+        "benign_rows": 0.999
+      },
+      "0.02": {
+        "attack_rows": 0.9988,
+        "benign_rows": 0.8318
+      },
+      "0.01": {
+        "attack_rows": 0.9114,
+        "benign_rows": 0.4544
+      },
+      "0.005": {
+        "attack_rows": 0.7202,
+        "benign_rows": 0.0088
+      },
+      "0.002": {
+        "attack_rows": 0.0056,
+        "benign_rows": 0.0052
+      },
+      "0.001": {
+        "attack_rows": 0.0026,
+        "benign_rows": 0.0048
+      },
+      "0.0005": {
+        "attack_rows": 0.0026,
+        "benign_rows": 0.0046
+      },
+      "0.0002": {
+        "attack_rows": 0.0026,
+        "benign_rows": 0.0042
+      },
+      "0.0001": {
+        "attack_rows": 0.0026,
+        "benign_rows": 0.0042
+      },
+      "5e-05": {
+        "attack_rows": 0.0026,
+        "benign_rows": 0.0042
+      },
+      "2e-05": {
+        "attack_rows": 0.0026,
+        "benign_rows": 0.0042
+      },
+      "1e-05": {
+        "attack_rows": 0.0026,
+        "benign_rows": 0.0042
+      },
+      "0.0": {
+        "attack_rows": 0.0026,
+        "benign_rows": 0.0042
+      }
+    },
+    "gafgyt.scan": {
+      "1.0": {
+        "attack_rows": 0.9996,
+        "benign_rows": 0.9994
+      },
+      "0.5": {
+        "attack_rows": 0.9994,
+        "benign_rows": 0.9994
+      },
+      "0.2": {
+        "attack_rows": 0.9994,
+        "benign_rows": 0.9994
+      },
+      "0.1": {
+        "attack_rows": 0.9994,
+        "benign_rows": 0.9968
+      },
+      "0.05": {
+        "attack_rows": 0.9856,
+        "benign_rows": 0.888
+      },
+      "0.02": {
+        "attack_rows": 0.8794,
+        "benign_rows": 0.1724
+      },
+      "0.01": {
+        "attack_rows": 0.6162,
+        "benign_rows": 0.0054
+      },
+      "0.005": {
+        "attack_rows": 0.6152,
+        "benign_rows": 0.0052
+      },
+      "0.002": {
+        "attack_rows": 0.6146,
+        "benign_rows": 0.0044
+      },
+      "0.001": {
+        "attack_rows": 0.6146,
+        "benign_rows": 0.0044
+      },
+      "0.0005": {
+        "attack_rows": 0.6146,
+        "benign_rows": 0.0042
+      },
+      "0.0002": {
+        "attack_rows": 0.6146,
+        "benign_rows": 0.0042
+      },
+      "0.0001": {
+        "attack_rows": 0.6146,
+        "benign_rows": 0.0042
+      },
+      "5e-05": {
+        "attack_rows": 0.6146,
+        "benign_rows": 0.0042
+      },
+      "2e-05": {
+        "attack_rows": 0.6146,
+        "benign_rows": 0.0042
+      },
+      "1e-05": {
+        "attack_rows": 0.6146,
+        "benign_rows": 0.0042
+      },
+      "0.0": {
+        "attack_rows": 0.6146,
+        "benign_rows": 0.0042
+      }
+    }
+  }
+}

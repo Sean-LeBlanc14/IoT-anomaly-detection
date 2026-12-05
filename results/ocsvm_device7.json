@@ -1,0 +1,12 @@
+{
+  "device": 7,
+  "detector": "ocsvm",
+  "threshold_pct": 99.0,
+  "seed": 0,
+  "results": {
+    "fpr": 0.006270133456051542,
+    "gafgyt.combo": 0.9997784179038334,
+    "gafgyt.junk": 0.9997526938703409,
+    "gafgyt.scan": 0.9997472741714203
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "device": 7,
+  "detector": "ae",
+  "threshold_pct": 99.0,
+  "seed": 0,
+  "results": {
+    "fpr": 0.006787850897376898,
+    "gafgyt.combo": 0.9998806865636026,
+    "gafgyt.junk": 0.9999646705529058,
+    "gafgyt.scan": 0.9999277926204058
+  }
+}

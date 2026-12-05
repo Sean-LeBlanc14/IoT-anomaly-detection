@@ -1,0 +1,12 @@
+{
+  "device": 3,
+  "detector": "iforest",
+  "threshold_pct": 99.0,
+  "seed": 0,
+  "results": {
+    "fpr": 0.0066748503912843335,
+    "gafgyt.combo": 0.005281623722035689,
+    "gafgyt.junk": 0.006745645534785381,
+    "gafgyt.scan": 0.014046941678520625
+  }
+}

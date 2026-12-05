@@ -1,0 +1,17 @@
+{
+  "device": 6,
+  "detector": "iforest",
+  "threshold_pct": 99.0,
+  "seed": 0,
+  "results": {
+    "fpr": 0.007156343260856325,
+    "gafgyt.combo": 0.0009386407091952025,
+    "gafgyt.junk": 0.0012384752992981973,
+    "gafgyt.scan": 0.004789238299820403,
+    "mirai.ack": 0.5480283462937738,
+    "mirai.scan": 0.0,
+    "mirai.syn": 0.0,
+    "mirai.udp": 0.5707215272874003,
+    "mirai.udpplain": 0.4920330947290137
+  }
+}

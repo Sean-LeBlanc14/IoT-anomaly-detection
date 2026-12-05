@@ -1,0 +1,12 @@
+{
+  "device": 3,
+  "detector": "kmeans",
+  "threshold_pct": 99.0,
+  "seed": 0,
+  "results": {
+    "fpr": 0.005677458953506215,
+    "gafgyt.combo": 0.9999434111744068,
+    "gafgyt.junk": 0.9998993187233615,
+    "gafgyt.scan": 0.9995376955903271
+  }
+}
