@@ -1,0 +1,627 @@
+{
+ "device": 9,
+ "detector": "ae",
+ "threshold_pct": 99.0,
+ "complete": true,
+ "runs": [
+  {
+   "detector": "ae",
+   "label": "ae[86-57-38-28]",
+   "config": {
+    "hidden": [
+     86,
+     57,
+     38,
+     28
+    ]
+   },
+   "features": "all",
+   "n_features": 115,
+   "seed": 0,
+   "size_kb": 147.116,
+   "fpr": 0.00030721966205837174,
+   "min_recall": 0.9989467417685579,
+   "mean_recall": 0.999650174433611,
+   "min_recall_strict": 0.990935181296374,
+   "min_auc": 0.9999976927222339,
+   "mean_auc": 0.9999991465631952,
+   "alert25_false_per_10k": 0.0,
+   "alert25_min_detection": 0.9992439862542956,
+   "recall": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.99965000699986,
+    "mirai.ack": 0.99976,
+    "mirai.scan": 0.9989467417685579,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99992
+   },
+   "recall_strict": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.990935181296374,
+    "mirai.ack": 0.99974,
+    "mirai.scan": 0.9954893071392591,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99986
+   },
+   "auc": {
+    "gafgyt.combo": 0.9999990353302611,
+    "gafgyt.junk": 0.9999994060248025,
+    "gafgyt.scan": 0.9999987097032252,
+    "mirai.ack": 0.9999995883256529,
+    "mirai.scan": 0.9999976927222339,
+    "mirai.syn": 0.9999992811059908,
+    "mirai.udp": 0.9999995821812596,
+    "mirai.udpplain": 0.9999998771121352
+   },
+   "latency_ms_mean": 0.018755438999505714,
+   "latency_ms_p99": 0.051326990071629545,
+   "numpy_matches": true,
+   "numpy_max_rel_err": 1.638698632942977e-07,
+   "numpy_flag_agreement": 1.0
+  },
+  {
+   "detector": "ae",
+   "label": "ae[28]",
+   "config": {
+    "hidden": [
+     28
+    ]
+   },
+   "features": "all",
+   "n_features": 115,
+   "seed": 0,
+   "size_kb": 27.252,
+   "fpr": 0.00030721966205837174,
+   "min_recall": 0.998809360260109,
+   "mean_recall": 0.9996217519200514,
+   "min_recall_strict": 0.9915301693966121,
+   "min_auc": 0.9999953467553591,
+   "mean_auc": 0.9999984959531056,
+   "alert25_false_per_10k": 0.0,
+   "alert25_min_detection": 0.999106529209622,
+   "recall": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.999580008399832,
+    "mirai.ack": 0.99974,
+    "mirai.scan": 0.998809360260109,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99992
+   },
+   "recall_strict": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.9915301693966121,
+    "mirai.ack": 0.99974,
+    "mirai.scan": 0.995764070156157,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99986
+   },
+   "auc": {
+    "gafgyt.combo": 0.9999984454685099,
+    "gafgyt.junk": 0.9999989073097783,
+    "gafgyt.scan": 0.9999978978915046,
+    "mirai.ack": 0.9999994316436253,
+    "mirai.scan": 0.9999953467553591,
+    "mirai.syn": 0.9999990076804915,
+    "mirai.udp": 0.999999133640553,
+    "mirai.udpplain": 0.9999997972350231
+   },
+   "latency_ms_mean": 0.0072332165013335725,
+   "latency_ms_p99": 0.021834460062564152,
+   "numpy_matches": true,
+   "numpy_max_rel_err": 1.0877861951882212e-07,
+   "numpy_flag_agreement": 1.0
+  },
+  {
+   "detector": "ae",
+   "label": "ae[16]",
+   "config": {
+    "hidden": [
+     16
+    ]
+   },
+   "features": "all",
+   "n_features": 115,
+   "seed": 0,
+   "size_kb": 16.164,
+   "fpr": 0.00030721966205837174,
+   "min_recall": 0.9987864633420341,
+   "mean_recall": 0.9996101399802886,
+   "min_recall_strict": 0.9907251854962901,
+   "min_auc": 0.9999955542696704,
+   "mean_auc": 0.9999985633369282,
+   "alert25_false_per_10k": 0.0,
+   "alert25_min_detection": 0.9990836197021764,
+   "recall": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.999510009799804,
+    "mirai.ack": 0.99974,
+    "mirai.scan": 0.9987864633420341,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99992
+   },
+   "recall_strict": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.9907251854962901,
+    "mirai.ack": 0.99974,
+    "mirai.scan": 0.9955351009754088,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99986
+   },
+   "auc": {
+    "gafgyt.combo": 0.9999984731182796,
+    "gafgyt.junk": 0.9999990530018078,
+    "gafgyt.scan": 0.9999980806835476,
+    "mirai.ack": 0.9999992534562212,
+    "mirai.scan": 0.9999955542696704,
+    "mirai.syn": 0.9999989892473118,
+    "mirai.udp": 0.9999993056835638,
+    "mirai.udpplain": 0.9999997972350231
+   },
+   "latency_ms_mean": 0.007285244499257715,
+   "latency_ms_p99": 0.018235040029139758,
+   "numpy_matches": true,
+   "numpy_max_rel_err": 1.0792178260883643e-07,
+   "numpy_flag_agreement": 1.0
+  },
+  {
+   "detector": "ae",
+   "label": "ae[8]",
+   "config": {
+    "hidden": [
+     8
+    ]
+   },
+   "features": "all",
+   "n_features": 115,
+   "seed": 0,
+   "size_kb": 8.772,
+   "fpr": 0.00030721966205837174,
+   "min_recall": 0.9987864633420341,
+   "mean_recall": 0.9996101399802886,
+   "min_recall_strict": 0.9900951980960381,
+   "min_auc": 0.9999958602653496,
+   "mean_auc": 0.999998598254438,
+   "alert25_false_per_10k": 0.0,
+   "alert25_min_detection": 0.9990836197021764,
+   "recall": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.999510009799804,
+    "mirai.ack": 0.99974,
+    "mirai.scan": 0.9987864633420341,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99992
+   },
+   "recall_strict": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.9900951980960381,
+    "mirai.ack": 0.99974,
+    "mirai.scan": 0.9953290287127353,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99986
+   },
+   "auc": {
+    "gafgyt.combo": 0.9999984485407066,
+    "gafgyt.junk": 0.9999990586053473,
+    "gafgyt.scan": 0.9999981344459132,
+    "mirai.ack": 0.9999991950844854,
+    "mirai.scan": 0.9999958602653496,
+    "mirai.syn": 0.9999989308755761,
+    "mirai.udp": 0.9999993732718895,
+    "mirai.udpplain": 0.9999997849462365
+   },
+   "latency_ms_mean": 0.0071772160011960295,
+   "latency_ms_p99": 0.018482519991493942,
+   "numpy_matches": true,
+   "numpy_max_rel_err": 1.6236094461597577e-07,
+   "numpy_flag_agreement": 1.0
+  },
+  {
+   "detector": "ae",
+   "label": "ae[4]",
+   "config": {
+    "hidden": [
+     4
+    ]
+   },
+   "features": "all",
+   "n_features": 115,
+   "seed": 0,
+   "size_kb": 5.076,
+   "fpr": 0.0004608294930875576,
+   "min_recall": 0.9987635664239594,
+   "mean_recall": 0.9996072778655293,
+   "min_recall_strict": 0.9899552008959821,
+   "min_auc": 0.9999956105447376,
+   "mean_auc": 0.9999985046356634,
+   "alert25_false_per_10k": 0.0,
+   "alert25_min_detection": 0.9990607101947309,
+   "recall": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.999510009799804,
+    "mirai.ack": 0.99974,
+    "mirai.scan": 0.9987635664239594,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99992
+   },
+   "recall_strict": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.9899552008959821,
+    "mirai.ack": 0.99974,
+    "mirai.scan": 0.9952603379585108,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99986
+   },
+   "auc": {
+    "gafgyt.combo": 0.9999983256528417,
+    "gafgyt.junk": 0.9999990586053473,
+    "gafgyt.scan": 0.9999980161687089,
+    "mirai.ack": 0.9999991612903226,
+    "mirai.scan": 0.9999956105447376,
+    "mirai.syn": 0.9999986605222734,
+    "mirai.udp": 0.9999993763440861,
+    "mirai.udpplain": 0.9999998279569893
+   },
+   "latency_ms_mean": 0.007394839000710363,
+   "latency_ms_p99": 0.020242310004050523,
+   "numpy_matches": true,
+   "numpy_max_rel_err": 1.6166477644617494e-07,
+   "numpy_flag_agreement": 1.0
+  },
+  {
+   "detector": "ae",
+   "label": "ae[2]",
+   "config": {
+    "hidden": [
+     2
+    ]
+   },
+   "features": "all",
+   "n_features": 115,
+   "seed": 0,
+   "size_kb": 3.228,
+   "fpr": 0.0004608294930875576,
+   "min_recall": 0.9987406695058845,
+   "mean_recall": 0.9996000408382681,
+   "min_recall_strict": 0.9902701945961081,
+   "min_auc": 0.9999955718556288,
+   "mean_auc": 0.9999984866183642,
+   "alert25_false_per_10k": 0.0,
+   "alert25_min_detection": 0.9990378006872852,
+   "recall": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.99947501049979,
+    "mirai.ack": 0.99974,
+    "mirai.scan": 0.9987406695058845,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99992
+   },
+   "recall_strict": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.9902701945961081,
+    "mirai.ack": 0.99974,
+    "mirai.scan": 0.9954206163850345,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99986
+   },
+   "auc": {
+    "gafgyt.combo": 0.9999983195084485,
+    "gafgyt.junk": 0.9999990530018077,
+    "gafgyt.scan": 0.9999979839112895,
+    "mirai.ack": 0.9999991428571428,
+    "mirai.scan": 0.9999955718556288,
+    "mirai.syn": 0.9999986328725038,
+    "mirai.udp": 0.9999993640552997,
+    "mirai.udpplain": 0.9999998248847927
+   },
+   "latency_ms_mean": 0.006622456999423321,
+   "latency_ms_p99": 0.016391070040526756,
+   "numpy_matches": true,
+   "numpy_max_rel_err": 2.1481508770953735e-07,
+   "numpy_flag_agreement": 1.0
+  },
+  {
+   "detector": "ae",
+   "label": "ae[8]",
+   "config": {
+    "hidden": [
+     8
+    ]
+   },
+   "features": "w3",
+   "n_features": 69,
+   "seed": 0,
+   "size_kb": 5.276,
+   "fpr": 0.0009216589861751152,
+   "min_recall": 0.998670026599468,
+   "mean_recall": 0.9995244526540434,
+   "min_recall_strict": 0.9778104437911241,
+   "min_auc": 0.9999962850205361,
+   "mean_auc": 0.9999984881094,
+   "alert25_false_per_10k": 0.0,
+   "alert25_min_detection": 0.9990191957405072,
+   "recall": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.998670026599468,
+    "mirai.ack": 0.99976,
+    "mirai.scan": 0.9989009479324082,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99994
+   },
+   "recall_strict": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.9778104437911241,
+    "mirai.ack": 0.99974,
+    "mirai.scan": 0.9950084718596877,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99986
+   },
+   "auc": {
+    "gafgyt.combo": 0.9999985529953916,
+    "gafgyt.junk": 0.9999991930902977,
+    "gafgyt.scan": 0.9999962850205361,
+    "mirai.ack": 0.999999287250384,
+    "mirai.scan": 0.9999963069486976,
+    "mirai.syn": 0.9999990076804915,
+    "mirai.udp": 0.9999994193548387,
+    "mirai.udpplain": 0.9999998525345624
+   },
+   "latency_ms_mean": 0.007373941499565717,
+   "latency_ms_p99": 0.018738820004955414,
+   "numpy_matches": true,
+   "numpy_max_rel_err": 1.464333378337179e-07,
+   "numpy_flag_agreement": 1.0
+  },
+  {
+   "detector": "ae",
+   "label": "ae[8]",
+   "config": {
+    "hidden": [
+     8
+    ]
+   },
+   "features": "w2",
+   "n_features": 46,
+   "seed": 0,
+   "size_kb": 3.528,
+   "fpr": 0.0006144393241167435,
+   "min_recall": 0.9965425653707011,
+   "mean_recall": 0.9991552813213003,
+   "min_recall_strict": 0.9919151616967661,
+   "min_auc": 0.9999914567413205,
+   "mean_auc": 0.9999976644429733,
+   "alert25_false_per_10k": 0.0,
+   "alert25_min_detection": 0.9969530355097366,
+   "recall": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.99807503849923,
+    "mirai.ack": 0.99976,
+    "mirai.scan": 0.9965425653707011,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99994
+   },
+   "recall_strict": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.9919151616967661,
+    "mirai.ack": 0.99974,
+    "mirai.scan": 0.9929248523148784,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99988
+   },
+   "auc": {
+    "gafgyt.combo": 0.9999986912442397,
+    "gafgyt.junk": 0.9999990530018078,
+    "gafgyt.scan": 0.9999941452783847,
+    "mirai.ack": 0.9999994347158218,
+    "mirai.scan": 0.9999914567413205,
+    "mirai.syn": 0.9999992012288788,
+    "mirai.udp": 0.9999994715821812,
+    "mirai.udpplain": 0.9999998617511521
+   },
+   "latency_ms_mean": 0.010879392999470383,
+   "latency_ms_p99": 0.0396554200438004,
+   "numpy_matches": true,
+   "numpy_max_rel_err": 1.4846528098576195e-07,
+   "numpy_flag_agreement": 1.0
+  },
+  {
+   "detector": "ae",
+   "label": "ae[8]",
+   "config": {
+    "hidden": [
+     8
+    ]
+   },
+   "features": "w1",
+   "n_features": 23,
+   "seed": 0,
+   "size_kb": 1.78,
+   "fpr": 0.0015360983102918587,
+   "min_recall": 0.9576508469830604,
+   "mean_recall": 0.9944088657757892,
+   "min_recall_strict": 0.5391642167156657,
+   "min_auc": 0.9998503578315532,
+   "mean_auc": 0.9999802585295348,
+   "alert25_false_per_10k": 0.0,
+   "alert25_min_detection": 0.9588062211013031,
+   "recall": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.9576508469830604,
+    "mirai.ack": 0.99976,
+    "mirai.scan": 0.9990154325227825,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99992
+   },
+   "recall_strict": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.5391642167156657,
+    "mirai.ack": 0.99974,
+    "mirai.scan": 0.921188807986445,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99986
+   },
+   "auc": {
+    "gafgyt.combo": 0.999998614439324,
+    "gafgyt.junk": 0.9999991034336642,
+    "gafgyt.scan": 0.9998503578315532,
+    "mirai.ack": 0.9999992688172044,
+    "mirai.scan": 0.999996711425745,
+    "mirai.syn": 0.9999988172043011,
+    "mirai.udp": 0.9999994470046083,
+    "mirai.udpplain": 0.9999997480798772
+   },
+   "latency_ms_mean": 0.0069064445013395925,
+   "latency_ms_p99": 0.021143509948160485,
+   "numpy_matches": true,
+   "numpy_max_rel_err": 1.0919979915972938e-07,
+   "numpy_flag_agreement": 1.0
+  },
+  {
+   "detector": "ae",
+   "label": "ae[8]",
+   "config": {
+    "hidden": [
+     8
+    ]
+   },
+   "features": "no_HpHp",
+   "n_features": 80,
+   "seed": 0,
+   "size_kb": 6.112,
+   "fpr": 0.0009216589861751152,
+   "min_recall": 0.9989467417685579,
+   "mean_recall": 0.9996691092264616,
+   "min_recall_strict": 0.9904801903961921,
+   "min_auc": 0.9999964476363663,
+   "mean_auc": 0.9999987266180885,
+   "alert25_false_per_10k": 0.0,
+   "alert25_min_detection": 0.9992439862542956,
+   "recall": {
+    "gafgyt.combo": 0.99962,
+    "gafgyt.junk": 0.9997811257432605,
+    "gafgyt.scan": 0.999685006299874,
+    "mirai.ack": 0.99978,
+    "mirai.scan": 0.9989467417685579,
+    "mirai.syn": 0.99974,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99994
+   },
+   "recall_strict": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.9904801903961921,
+    "mirai.ack": 0.99974,
+    "mirai.scan": 0.9955808948115583,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99986
+   },
+   "auc": {
+    "gafgyt.combo": 0.9999984270353303,
+    "gafgyt.junk": 0.9999992155044561,
+    "gafgyt.scan": 0.999998284980537,
+    "mirai.ack": 0.9999994439324118,
+    "mirai.scan": 0.9999964476363663,
+    "mirai.syn": 0.9999987250384025,
+    "mirai.udp": 0.9999994101382488,
+    "mirai.udpplain": 0.9999998586789555
+   },
+   "latency_ms_mean": 0.007101059500143947,
+   "latency_ms_p99": 0.017087389967400626,
+   "numpy_matches": true,
+   "numpy_max_rel_err": 7.523111751612127e-08,
+   "numpy_flag_agreement": 1.0
+  },
+  {
+   "detector": "ae",
+   "label": "ae[8]",
+   "config": {
+    "hidden": [
+     8
+    ]
+   },
+   "features": "MI_H",
+   "n_features": 30,
+   "seed": 0,
+   "size_kb": 2.312,
+   "fpr": 0.0015360983102918587,
+   "min_recall": 0.9993130924577552,
+   "mean_recall": 0.9997509682697607,
+   "min_recall_strict": 0.9988780510143335,
+   "min_auc": 0.9999937130198067,
+   "mean_auc": 0.9999975111913572,
+   "alert25_false_per_10k": 0.0,
+   "alert25_min_detection": 0.999610538373425,
+   "recall": {
+    "gafgyt.combo": 0.99972,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.99965000699986,
+    "mirai.ack": 1.0,
+    "mirai.scan": 0.9993130924577552,
+    "mirai.syn": 0.99974,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99998
+   },
+   "recall_strict": {
+    "gafgyt.combo": 0.9996,
+    "gafgyt.junk": 0.9997446467004706,
+    "gafgyt.scan": 0.99965000699986,
+    "mirai.ack": 0.99974,
+    "mirai.scan": 0.9988780510143335,
+    "mirai.syn": 0.99972,
+    "mirai.udp": 0.99986,
+    "mirai.udpplain": 0.99992
+   },
+   "auc": {
+    "gafgyt.combo": 0.9999974193548387,
+    "gafgyt.junk": 0.9999970469346313,
+    "gafgyt.scan": 0.999995833416665,
+    "mirai.ack": 0.9999997265745008,
+    "mirai.scan": 0.9999937130198067,
+    "mirai.syn": 0.9999979231950845,
+    "mirai.udp": 0.9999986466973887,
+    "mirai.udpplain": 0.9999997803379416
+   },
+   "latency_ms_mean": 0.006772844498698305,
+   "latency_ms_p99": 0.016220850041008813,
+   "numpy_matches": true,
+   "numpy_max_rel_err": 9.1543906288334e-08,
+   "numpy_flag_agreement": 1.0
+  }
+ ]
+}
