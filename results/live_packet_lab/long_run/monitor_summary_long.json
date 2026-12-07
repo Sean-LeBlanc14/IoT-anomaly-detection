@@ -1,0 +1,15 @@
+{
+  "feature_compatibility": "UNVALIDATED",
+  "input_records": 12022,
+  "eligible_packets_both_directions": 1944,
+  "scored_source_packets": 1944,
+  "flagged_rows": 1038,
+  "alert_episodes": 1,
+  "capture_socket_statistics": {
+    "socket_packets": 12025,
+    "socket_drops": 0
+  },
+  "mean_extraction_and_score_ms": 1.5207798096320095,
+  "p99_extraction_and_score_ms": 1.7905485806113575,
+  "note": "Processing times only for scored packets; full packet capture, background CPU, CSV output and network impact require separate measurement."
+}

@@ -1,0 +1,4 @@
+phase,label,start_epoch,end_epoch,sent,payload_bytes,spacing_seconds,note
+slow_before,synthetic_controlled,1796668570.335072,1796669170.337486,120,60,5.0,not botnet traffic
+burst,synthetic_controlled,1796669170.34129,1796669260.3495512,1800,27,0.05,not botnet traffic
+slow_after,synthetic_controlled,1796669260.350183,1796669380.358256,24,60,5.0,not botnet traffic
