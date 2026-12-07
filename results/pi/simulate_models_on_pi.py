@@ -1,7 +1,7 @@
 """Run on the Pi: replay saved rows through ONE exported model and measure it.
 
 Needs only numpy. Put this file, the model .npz and simulated_inputs.csv in one folder.
-Usage:    python3 simulate_models_on_pi.py MODEL.npz
+Usage:    python3 simulate_models_on_pi.py MODEL.npz [REPLAY.csv]   (default: simulated_inputs.csv)
 Every run adds a line to pi_results.json (or pi_results.txt if json is missing).
 Run each model in its own process so the memory number is that model's alone:
     for m in autoencoder.npz pca_4_w1.npz; do python3 simulate_models_on_pi.py $m; done
@@ -75,7 +75,8 @@ false_alerts = 0
 flags = {"normal": [0, 0], "attack": [0, 0]}  # [flagged, total]
 times = []
 
-with open(here / "simulated_inputs.csv", newline="") as f:
+replay = sys.argv[2] if len(sys.argv) > 2 else "simulated_inputs.csv"
+with open(here / replay, newline="") as f:
     reader = csv.reader(f)
     next(reader)
     for n_row, line in enumerate(reader, 1):
@@ -105,7 +106,7 @@ with open(here / "simulated_inputs.csv", newline="") as f:
 ms = np.array(times) * 1000
 rate = lambda g: flags[g][0] / max(flags[g][1], 1)
 result = {
-    "model": name, "kind": kind, "n_features": len(mean), "file_kb": round((here / name).stat().st_size / 1000, 1),
+    "model": name, "replay": replay, "kind": kind, "n_features": len(mean), "file_kb": round((here / name).stat().st_size / 1000, 1),
     "ms_per_row_mean": round(float(ms.mean()), 4), "ms_per_row_p99": round(float(np.percentile(ms, 99)), 4),
     "ms_per_row_max": round(float(ms.max()), 4),
     "mem_start_kb": mem_start, "mem_peak_kb": mem_kb("VmHWM"),

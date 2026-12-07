@@ -1,0 +1,148 @@
+00:35:42  === start: {'held_out': [3], 'detectors': ['pca', 'kmeans'], 'seed': 0}
+00:35:44  device 1 normal rows: 49548
+00:35:44  device 2 normal rows: 13113
+00:35:46  device 3 normal rows: 39100
+00:35:51  device 4 normal rows: 175240
+00:35:53  device 5 normal rows: 62154
+00:35:57  device 6 normal rows: 98514
+00:35:58  device 7 normal rows: 52150
+00:35:59  device 8 normal rows: 46585
+00:36:00  device 9 normal rows: 19528
+00:36:05  held-out 3: train 120307 rows from [1, 2, 4, 5, 6, 7, 8, 9], test 39100 normal rows, 3 attacks
+00:36:06  held-out 3 pca    w2   pca[4]        1.3KB fpr 0.0065 min_recall 1.0000 mean_recall 1.0000 min_auc 1.0000 (0s)
+00:36:06  held-out 3 pca    w2   pca[8]        2.0KB fpr 0.0070 min_recall 1.0000 mean_recall 1.0000 min_auc 1.0000 (0s)
+00:36:06  held-out 3 pca    w2   pca[16]       3.5KB fpr 0.0000 min_recall 0.9993 mean_recall 0.9996 min_auc 0.9997 (0s)
+00:36:07  held-out 3 pca    all  pca[8]        5.1KB fpr 0.0025 min_recall 0.9994 mean_recall 0.9997 min_auc 1.0000 (0s)
+00:36:07  held-out 3 kmeans w2   kmeans[4]     1.1KB fpr 0.0046 min_recall 0.9999 mean_recall 0.9999 min_auc 1.0000 (0s)
+00:36:07  held-out 3 kmeans w2   kmeans[16]    3.3KB fpr 0.0046 min_recall 0.9999 mean_recall 0.9999 min_auc 1.0000 (1s)
+00:36:08  held-out 3 kmeans w2   kmeans[64]   12.1KB fpr 0.0009 min_recall 0.9994 mean_recall 0.9996 min_auc 0.9999 (1s)
+00:36:09  held-out 3 kmeans all  kmeans[16]    8.3KB fpr 0.0055 min_recall 1.0000 mean_recall 1.0000 min_auc 1.0000 (1s)
+00:36:09  === done in 0.4 min
+00:36:20  === start: {'held_out': [1, 2, 3, 4, 5, 6, 7, 8, 9], 'detectors': ['ae', 'pca', 'kmeans'], 'seed': 0}
+00:36:20  device 1 normal rows: 49548
+00:36:21  device 2 normal rows: 13113
+00:36:21  device 3 normal rows: 39100
+00:36:23  device 4 normal rows: 175240
+00:36:24  device 5 normal rows: 62154
+00:36:25  device 6 normal rows: 98514
+00:36:26  device 7 normal rows: 52150
+00:36:26  device 8 normal rows: 46585
+00:36:27  device 9 normal rows: 19528
+00:36:38  held-out 1: train 116824 rows from [2, 3, 4, 5, 6, 7, 8, 9], test 49548 normal rows, 8 attacks
+00:36:52  held-out 1 ae     w2   ae[8]         3.5KB fpr 0.0048 min_recall 0.9998 mean_recall 1.0000 min_auc 0.9999 (14s)
+00:36:58  held-out 1 ae     w2   ae[16]        6.5KB fpr 0.0034 min_recall 0.9997 mean_recall 0.9999 min_auc 1.0000 (6s)
+00:37:05  held-out 1 ae     w2   ae[32]       12.5KB fpr 0.0014 min_recall 0.9997 mean_recall 0.9999 min_auc 1.0000 (7s)
+00:37:14  held-out 1 ae     all  ae[16]       16.2KB fpr 0.0027 min_recall 0.9996 mean_recall 0.9998 min_auc 1.0000 (9s)
+00:37:14  held-out 1 pca    w2   pca[4]        1.3KB fpr 0.0041 min_recall 0.9945 mean_recall 0.9991 min_auc 0.9998 (0s)
+00:37:15  held-out 1 pca    w2   pca[8]        2.0KB fpr 0.0048 min_recall 0.9998 mean_recall 1.0000 min_auc 0.9999 (0s)
+00:37:15  held-out 1 pca    w2   pca[16]       3.5KB fpr 0.0000 min_recall 0.9994 mean_recall 0.9998 min_auc 1.0000 (0s)
+00:37:16  held-out 1 pca    all  pca[8]        5.1KB fpr 0.0015 min_recall 0.9995 mean_recall 0.9998 min_auc 1.0000 (1s)
+00:37:16  held-out 1 kmeans w2   kmeans[4]     1.1KB fpr 0.0035 min_recall 0.9976 mean_recall 0.9997 min_auc 1.0000 (0s)
+00:37:17  held-out 1 kmeans w2   kmeans[16]    3.3KB fpr 0.0034 min_recall 0.9973 mean_recall 0.9996 min_auc 1.0000 (0s)
+00:37:17  held-out 1 kmeans w2   kmeans[64]   12.1KB fpr 0.0004 min_recall 0.9996 mean_recall 0.9998 min_auc 1.0000 (1s)
+00:37:19  held-out 1 kmeans all  kmeans[16]    8.3KB fpr 0.0035 min_recall 0.9997 mean_recall 0.9999 min_auc 1.0000 (1s)
+00:37:28  held-out 2: train 128969 rows from [1, 3, 4, 5, 6, 7, 8, 9], test 13113 normal rows, 8 attacks
+00:37:36  held-out 2 ae     w2   ae[8]         3.5KB fpr 0.0040 min_recall 0.9965 mean_recall 0.9995 min_auc 1.0000 (7s)
+00:37:42  held-out 2 ae     w2   ae[16]        6.5KB fpr 0.0045 min_recall 0.9971 mean_recall 0.9995 min_auc 0.9994 (6s)
+00:37:50  held-out 2 ae     w2   ae[32]       12.5KB fpr 0.0334 min_recall 0.9991 mean_recall 0.9998 min_auc 0.9998 (8s)
+00:38:01  held-out 2 ae     all  ae[16]       16.2KB fpr 0.0041 min_recall 0.9968 mean_recall 0.9995 min_auc 0.9992 (11s)
+00:38:01  held-out 2 pca    w2   pca[4]        1.3KB fpr 0.0036 min_recall 0.9894 mean_recall 0.9986 min_auc 0.9999 (0s)
+00:38:01  held-out 2 pca    w2   pca[8]        2.0KB fpr 0.0042 min_recall 0.9971 mean_recall 0.9996 min_auc 1.0000 (0s)
+00:38:02  held-out 2 pca    w2   pca[16]       3.5KB fpr 0.0078 min_recall 0.9962 mean_recall 0.9993 min_auc 0.9987 (0s)
+00:38:02  held-out 2 pca    all  pca[8]        5.1KB fpr 0.0016 min_recall 0.9958 mean_recall 0.9993 min_auc 0.9999 (1s)
+00:38:03  held-out 2 kmeans w2   kmeans[4]     1.1KB fpr 0.0026 min_recall 0.9941 mean_recall 0.9991 min_auc 1.0000 (0s)
+00:38:03  held-out 2 kmeans w2   kmeans[16]    3.3KB fpr 0.0026 min_recall 0.9920 mean_recall 0.9989 min_auc 1.0000 (1s)
+00:38:04  held-out 2 kmeans w2   kmeans[64]   12.1KB fpr 0.0021 min_recall 0.9912 mean_recall 0.9988 min_auc 0.9983 (1s)
+00:38:05  held-out 2 kmeans all  kmeans[16]    8.3KB fpr 0.0044 min_recall 0.9997 mean_recall 1.0000 min_auc 1.0000 (1s)
+00:38:07  held-out 3: train 120307 rows from [1, 2, 4, 5, 6, 7, 8, 9], test 39100 normal rows, 3 attacks
+00:38:12  held-out 3 ae     w2   ae[8]         3.5KB fpr 0.0072 min_recall 1.0000 mean_recall 1.0000 min_auc 1.0000 (6s)
+00:38:19  held-out 3 ae     w2   ae[16]        6.5KB fpr 0.0057 min_recall 0.9994 mean_recall 0.9998 min_auc 0.9999 (7s)
+00:38:32  held-out 3 ae     w2   ae[32]       12.5KB fpr 0.0252 min_recall 0.9996 mean_recall 0.9998 min_auc 1.0000 (13s)
+00:38:43  held-out 3 ae     all  ae[16]       16.2KB fpr 0.0041 min_recall 0.9994 mean_recall 0.9997 min_auc 0.9999 (10s)
+00:38:43  held-out 3 pca    w2   pca[4]        1.3KB fpr 0.0065 min_recall 1.0000 mean_recall 1.0000 min_auc 1.0000 (0s)
+00:38:43  held-out 3 pca    w2   pca[8]        2.0KB fpr 0.0070 min_recall 1.0000 mean_recall 1.0000 min_auc 1.0000 (0s)
+00:38:43  held-out 3 pca    w2   pca[16]       3.5KB fpr 0.0000 min_recall 0.9993 mean_recall 0.9996 min_auc 0.9997 (0s)
+00:38:44  held-out 3 pca    all  pca[8]        5.1KB fpr 0.0025 min_recall 0.9994 mean_recall 0.9997 min_auc 1.0000 (0s)
+00:38:44  held-out 3 kmeans w2   kmeans[4]     1.1KB fpr 0.0046 min_recall 0.9999 mean_recall 0.9999 min_auc 1.0000 (0s)
+00:38:45  held-out 3 kmeans w2   kmeans[16]    3.3KB fpr 0.0046 min_recall 0.9999 mean_recall 0.9999 min_auc 1.0000 (1s)
+00:38:45  held-out 3 kmeans w2   kmeans[64]   12.1KB fpr 0.0009 min_recall 0.9994 mean_recall 0.9996 min_auc 0.9999 (1s)
+00:38:46  held-out 3 kmeans all  kmeans[16]    8.3KB fpr 0.0055 min_recall 1.0000 mean_recall 1.0000 min_auc 1.0000 (0s)
+00:38:55  held-out 4: train 113340 rows from [1, 2, 3, 5, 6, 7, 8, 9], test 175240 normal rows, 8 attacks
+00:39:02  held-out 4 ae     w2   ae[8]         3.5KB fpr 0.0299 min_recall 0.9998 mean_recall 0.9999 min_auc 0.9999 (6s)
+00:39:09  held-out 4 ae     w2   ae[16]        6.5KB fpr 0.0398 min_recall 0.9996 mean_recall 0.9998 min_auc 0.9999 (7s)
+00:39:16  held-out 4 ae     w2   ae[32]       12.5KB fpr 0.0527 min_recall 0.9995 mean_recall 0.9998 min_auc 0.9999 (7s)
+00:39:26  held-out 4 ae     all  ae[16]       16.2KB fpr 0.0373 min_recall 0.9995 mean_recall 0.9998 min_auc 0.9997 (11s)
+00:39:27  held-out 4 pca    w2   pca[4]        1.3KB fpr 0.0246 min_recall 0.9998 mean_recall 0.9999 min_auc 1.0000 (0s)
+00:39:27  held-out 4 pca    w2   pca[8]        2.0KB fpr 0.0295 min_recall 0.9998 mean_recall 0.9999 min_auc 1.0000 (0s)
+00:39:28  held-out 4 pca    w2   pca[16]       3.5KB fpr 0.0532 min_recall 0.9994 mean_recall 0.9997 min_auc 0.9997 (0s)
+00:39:29  held-out 4 pca    all  pca[8]        5.1KB fpr 0.0330 min_recall 0.9994 mean_recall 0.9997 min_auc 0.9998 (1s)
+00:39:30  held-out 4 kmeans w2   kmeans[4]     1.1KB fpr 0.0211 min_recall 0.9996 mean_recall 0.9999 min_auc 0.9999 (1s)
+00:39:30  held-out 4 kmeans w2   kmeans[16]    3.3KB fpr 0.0216 min_recall 0.9996 mean_recall 0.9999 min_auc 0.9999 (1s)
+00:39:31  held-out 4 kmeans w2   kmeans[64]   12.1KB fpr 0.0477 min_recall 0.9995 mean_recall 0.9998 min_auc 0.9998 (1s)
+00:39:33  held-out 4 kmeans all  kmeans[16]    8.3KB fpr 0.0298 min_recall 0.9996 mean_recall 0.9999 min_auc 0.9994 (1s)
+00:39:45  held-out 5: train 113340 rows from [1, 2, 3, 4, 6, 7, 8, 9], test 62154 normal rows, 8 attacks
+00:39:53  held-out 5 ae     w2   ae[8]         3.5KB fpr 0.0071 min_recall 0.9935 mean_recall 0.9987 min_auc 0.9998 (8s)
+00:40:00  held-out 5 ae     w2   ae[16]        6.5KB fpr 0.0094 min_recall 0.9976 mean_recall 0.9996 min_auc 0.9999 (7s)
+00:40:09  held-out 5 ae     w2   ae[32]       12.5KB fpr 0.0059 min_recall 0.9989 mean_recall 0.9997 min_auc 1.0000 (9s)
+00:40:20  held-out 5 ae     all  ae[16]       16.2KB fpr 0.0034 min_recall 0.9996 mean_recall 0.9998 min_auc 0.9999 (11s)
+00:40:20  held-out 5 pca    w2   pca[4]        1.3KB fpr 0.0039 min_recall 0.9877 mean_recall 0.9975 min_auc 0.9997 (0s)
+00:40:21  held-out 5 pca    w2   pca[8]        2.0KB fpr 0.0069 min_recall 0.9916 mean_recall 0.9984 min_auc 0.9996 (0s)
+00:40:21  held-out 5 pca    w2   pca[16]       3.5KB fpr 0.0065 min_recall 0.9981 mean_recall 0.9995 min_auc 0.9998 (0s)
+00:40:22  held-out 5 pca    all  pca[8]        5.1KB fpr 0.0039 min_recall 0.9972 mean_recall 0.9995 min_auc 1.0000 (1s)
+00:40:22  held-out 5 kmeans w2   kmeans[4]     1.1KB fpr 0.0025 min_recall 0.9943 mean_recall 0.9990 min_auc 0.9999 (0s)
+00:40:22  held-out 5 kmeans w2   kmeans[16]    3.3KB fpr 0.0040 min_recall 0.9983 mean_recall 0.9998 min_auc 0.9999 (0s)
+00:40:23  held-out 5 kmeans w2   kmeans[64]   12.1KB fpr 0.0017 min_recall 0.9994 mean_recall 0.9998 min_auc 0.9999 (1s)
+00:40:24  held-out 5 kmeans all  kmeans[16]    8.3KB fpr 0.0033 min_recall 0.9916 mean_recall 0.9988 min_auc 0.9999 (1s)
+00:40:34  held-out 6: train 113340 rows from [1, 2, 3, 4, 5, 7, 8, 9], test 98514 normal rows, 8 attacks
+00:40:41  held-out 6 ae     w2   ae[8]         3.5KB fpr 0.0155 min_recall 1.0000 mean_recall 1.0000 min_auc 1.0000 (7s)
+00:40:47  held-out 6 ae     w2   ae[16]        6.5KB fpr 0.0238 min_recall 0.9996 mean_recall 0.9998 min_auc 0.9998 (6s)
+00:40:55  held-out 6 ae     w2   ae[32]       12.5KB fpr 0.0710 min_recall 0.9996 mean_recall 0.9998 min_auc 0.9999 (8s)
+00:41:05  held-out 6 ae     all  ae[16]       16.2KB fpr 0.0238 min_recall 0.9996 mean_recall 0.9998 min_auc 0.9998 (10s)
+00:41:05  held-out 6 pca    w2   pca[4]        1.3KB fpr 0.0027 min_recall 1.0000 mean_recall 1.0000 min_auc 1.0000 (0s)
+00:41:06  held-out 6 pca    w2   pca[8]        2.0KB fpr 0.0162 min_recall 1.0000 mean_recall 1.0000 min_auc 1.0000 (0s)
+00:41:06  held-out 6 pca    w2   pca[16]       3.5KB fpr 0.0409 min_recall 0.9995 mean_recall 0.9998 min_auc 0.9997 (0s)
+00:41:07  held-out 6 pca    all  pca[8]        5.1KB fpr 0.0163 min_recall 0.9996 mean_recall 0.9998 min_auc 0.9999 (1s)
+00:41:08  held-out 6 kmeans w2   kmeans[4]     1.1KB fpr 0.0017 min_recall 0.9999 mean_recall 1.0000 min_auc 1.0000 (1s)
+00:41:08  held-out 6 kmeans w2   kmeans[16]    3.3KB fpr 0.0018 min_recall 0.9999 mean_recall 1.0000 min_auc 1.0000 (0s)
+00:41:09  held-out 6 kmeans w2   kmeans[64]   12.1KB fpr 0.0140 min_recall 0.9996 mean_recall 0.9998 min_auc 0.9998 (1s)
+00:41:10  held-out 6 kmeans all  kmeans[16]    8.3KB fpr 0.0020 min_recall 0.9999 mean_recall 1.0000 min_auc 1.0000 (1s)
+00:41:14  held-out 7: train 115957 rows from [1, 2, 3, 4, 5, 6, 8, 9], test 52150 normal rows, 3 attacks
+00:41:21  held-out 7 ae     w2   ae[8]         3.5KB fpr 0.0055 min_recall 1.0000 mean_recall 1.0000 min_auc 1.0000 (7s)
+00:41:28  held-out 7 ae     w2   ae[16]        6.5KB fpr 0.0071 min_recall 0.9998 mean_recall 0.9999 min_auc 0.9999 (7s)
+00:41:36  held-out 7 ae     w2   ae[32]       12.5KB fpr 0.0256 min_recall 0.9998 mean_recall 0.9999 min_auc 1.0000 (8s)
+00:41:47  held-out 7 ae     all  ae[16]       16.2KB fpr 0.0077 min_recall 0.9998 mean_recall 0.9998 min_auc 0.9999 (11s)
+00:41:47  held-out 7 pca    w2   pca[4]        1.3KB fpr 0.0047 min_recall 0.9999 mean_recall 1.0000 min_auc 1.0000 (0s)
+00:41:48  held-out 7 pca    w2   pca[8]        2.0KB fpr 0.0062 min_recall 1.0000 mean_recall 1.0000 min_auc 1.0000 (0s)
+00:41:48  held-out 7 pca    w2   pca[16]       3.5KB fpr 0.0063 min_recall 0.9997 mean_recall 0.9997 min_auc 0.9998 (0s)
+00:41:48  held-out 7 pca    all  pca[8]        5.1KB fpr 0.0044 min_recall 0.9998 mean_recall 0.9998 min_auc 1.0000 (1s)
+00:41:49  held-out 7 kmeans w2   kmeans[4]     1.1KB fpr 0.0038 min_recall 0.9999 mean_recall 0.9999 min_auc 1.0000 (0s)
+00:41:49  held-out 7 kmeans w2   kmeans[16]    3.3KB fpr 0.0037 min_recall 0.9999 mean_recall 0.9999 min_auc 1.0000 (0s)
+00:41:50  held-out 7 kmeans w2   kmeans[64]   12.1KB fpr 0.0325 min_recall 0.9997 mean_recall 0.9998 min_auc 0.9998 (1s)
+00:41:51  held-out 7 kmeans all  kmeans[16]    8.3KB fpr 0.0046 min_recall 0.9999 mean_recall 1.0000 min_auc 1.0000 (1s)
+00:42:04  held-out 8: train 117812 rows from [1, 2, 3, 4, 5, 6, 7, 9], test 46585 normal rows, 8 attacks
+00:42:11  held-out 8 ae     w2   ae[8]         3.5KB fpr 0.0889 min_recall 0.9999 mean_recall 1.0000 min_auc 0.9965 (8s)
+00:42:19  held-out 8 ae     w2   ae[16]        6.5KB fpr 0.0976 min_recall 0.9981 mean_recall 0.9996 min_auc 0.9958 (8s)
+00:42:27  held-out 8 ae     w2   ae[32]       12.5KB fpr 0.0957 min_recall 0.9995 mean_recall 0.9998 min_auc 0.9962 (8s)
+00:42:38  held-out 8 ae     all  ae[16]       16.2KB fpr 0.0906 min_recall 0.9985 mean_recall 0.9996 min_auc 0.9959 (10s)
+00:42:38  held-out 8 pca    w2   pca[4]        1.3KB fpr 0.0871 min_recall 0.9999 mean_recall 1.0000 min_auc 0.9954 (0s)
+00:42:38  held-out 8 pca    w2   pca[8]        2.0KB fpr 0.0853 min_recall 0.9999 mean_recall 1.0000 min_auc 0.9962 (0s)
+00:42:39  held-out 8 pca    w2   pca[16]       3.5KB fpr 0.0901 min_recall 0.9974 mean_recall 0.9994 min_auc 0.9963 (0s)
+00:42:40  held-out 8 pca    all  pca[8]        5.1KB fpr 0.0871 min_recall 0.9973 mean_recall 0.9994 min_auc 0.9962 (1s)
+00:42:40  held-out 8 kmeans w2   kmeans[4]     1.1KB fpr 0.0779 min_recall 0.9998 mean_recall 1.0000 min_auc 0.9960 (0s)
+00:42:41  held-out 8 kmeans w2   kmeans[16]    3.3KB fpr 0.0891 min_recall 0.9998 mean_recall 1.0000 min_auc 0.9959 (1s)
+00:42:42  held-out 8 kmeans w2   kmeans[64]   12.1KB fpr 0.0917 min_recall 1.0000 mean_recall 1.0000 min_auc 0.9959 (1s)
+00:42:43  held-out 8 kmeans all  kmeans[16]    8.3KB fpr 0.0866 min_recall 0.9999 mean_recall 1.0000 min_auc 0.9959 (1s)
+00:42:54  held-out 9: train 126831 rows from [1, 2, 3, 4, 5, 6, 7, 8], test 19528 normal rows, 8 attacks
+00:43:01  held-out 9 ae     w2   ae[8]         3.5KB fpr 0.0166 min_recall 0.9999 mean_recall 1.0000 min_auc 0.9999 (7s)
+00:43:09  held-out 9 ae     w2   ae[16]        6.5KB fpr 0.0124 min_recall 0.9974 mean_recall 0.9994 min_auc 0.9998 (8s)
+00:43:17  held-out 9 ae     w2   ae[32]       12.5KB fpr 0.0136 min_recall 0.9997 mean_recall 0.9999 min_auc 1.0000 (8s)
+00:43:28  held-out 9 ae     all  ae[16]       16.2KB fpr 0.0100 min_recall 0.9972 mean_recall 0.9993 min_auc 0.9999 (11s)
+00:43:28  held-out 9 pca    w2   pca[4]        1.3KB fpr 0.0183 min_recall 0.9998 mean_recall 0.9999 min_auc 0.9998 (0s)
+00:43:29  held-out 9 pca    w2   pca[8]        2.0KB fpr 0.0154 min_recall 0.9938 mean_recall 0.9992 min_auc 0.9996 (0s)
+00:43:29  held-out 9 pca    w2   pca[16]       3.5KB fpr 0.0057 min_recall 0.9967 mean_recall 0.9992 min_auc 0.9995 (0s)
+00:43:30  held-out 9 pca    all  pca[8]        5.1KB fpr 0.0117 min_recall 0.9998 mean_recall 0.9999 min_auc 0.9999 (1s)
+00:43:31  held-out 9 kmeans w2   kmeans[4]     1.1KB fpr 0.0114 min_recall 0.9993 mean_recall 0.9998 min_auc 0.9998 (1s)
+00:43:31  held-out 9 kmeans w2   kmeans[16]    3.3KB fpr 0.0164 min_recall 0.9997 mean_recall 0.9999 min_auc 0.9998 (0s)
+00:43:32  held-out 9 kmeans w2   kmeans[64]   12.1KB fpr 0.0082 min_recall 0.9951 mean_recall 0.9989 min_auc 0.9997 (1s)
+00:43:33  held-out 9 kmeans all  kmeans[16]    8.3KB fpr 0.0148 min_recall 0.9997 mean_recall 0.9999 min_auc 0.9999 (1s)
+00:43:33  === done in 7.2 min
