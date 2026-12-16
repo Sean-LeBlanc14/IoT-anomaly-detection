@@ -1,5 +1,8 @@
-numpy
-pandas
-scikit-learn
-torch
-matplotlib
+# Laptop side: training, experiments, figures, tests. Python 3.12.
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.9.1
+torch==2.15.0
+matplotlib==3.11.2
+pytest==9.2.0
+# Raspberry Pi side (experiments/pi_replay, experiments/live_packet_lab): numpy only.

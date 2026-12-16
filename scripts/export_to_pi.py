@@ -22,6 +22,7 @@ Examples:
 Writes results/pi/<detector>_<size>_<features>.npz (or shared_..._unseen<DEVICE>.npz).
 Replay data: per-device models use results/pi/simulated_inputs.csv (written if missing);
 --shared writes results/pi/simulated_inputs_dev<DEVICE>.csv (500 normal, 500 attack, 500 normal).
+Then run experiments/pi_replay/simulate_models_on_pi.py on the Pi with these files.
 """
 
 import argparse
